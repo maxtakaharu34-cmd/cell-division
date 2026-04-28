@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 
 // ============================================================
-// 🦠 Cell Division RTS — 細胞を分裂させて陣地を広げる
+// 🦠 細胞分裂 RTS — 細胞を分裂させて陣地を広げる
 // ============================================================
 
 interface Cell {
@@ -439,7 +439,7 @@ export default function CellDivision() {
     if (gameState === "menu") {
       ctx.font = "bold 36px monospace";
       ctx.fillStyle = "#0af";
-      ctx.fillText("🦠 Cell Division RTS", W / 2, H / 2 - 50);
+      ctx.fillText("🦠 細胞分裂 RTS", W / 2, H / 2 - 50);
       ctx.font = "14px monospace";
       ctx.fillStyle = "#aaa";
       ctx.fillText("Click your cells, then click enemy/neutral to send units", W / 2, H / 2 + 10);
@@ -520,7 +520,7 @@ export default function CellDivision() {
 
   return (
     <div style={{ background: "#050810", minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 16, fontFamily: "monospace", color: "#eee" }}>
-      <h1 style={{ margin: "0 0 8px", fontSize: 24, color: "#0af" }}>🦠 Cell Division RTS</h1>
+      <h1 style={{ margin: "0 0 8px", fontSize: 24, color: "#0af" }}>🦠 細胞分裂 RTS</h1>
       <canvas ref={canvasRef} width={W} height={H}
         onClick={handleClick}
         style={{ border: "2px solid #1a2a4a", borderRadius: 8, cursor: "pointer", maxWidth: "100%", touchAction: "none" }}
